@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>汉语之路 · HSK 4</title>
+<meta name="description" content="Application d'entraînement au HSK 4 nouvelle formule : vocabulaire, grammaire, caractères et examens blancs, avec révision espacée FSRS.">
+<meta name="theme-color" content="#c8102e">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HSK 4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css?v=hsk4-e70fd5ca">
+<style>.top{padding-top:calc(14px + env(safe-area-inset-top))}.sesstop{padding-top:calc(12px + env(safe-area-inset-top))}
+#boot{position:fixed;inset:0;display:grid;place-items:center;background:#c8102e;color:#ffd77a;font:700 22px sans-serif;z-index:999}</style></head>
+<body><div id="boot">汉语之路 · chargement…</div><div id="app"></div>
+<nav class="tabs"><button data-tab="home"><span>🏠</span>Accueil</button><button data-tab="train"><span>⚡</span>Entraîner</button><button data-tab="exam"><span>📝</span>Examens</button><button data-tab="lib"><span>📚</span>Biblio</button><button data-tab="me"><span>🏮</span>Profil</button></nav>
+<div id="toast" class="toast"></div><canvas id="fx"></canvas>
+<script>window.HSK_LOGO="icons/icon-192.png";</script>
+<script src="data.js?v=hsk4-e70fd5ca"></script>
+<script src="strokes.js?v=hsk4-e70fd5ca"></script>
+<script src="app.js?v=hsk4-e70fd5ca"></script>
+<script>document.getElementById('boot').remove();</script>
+</body></html>
