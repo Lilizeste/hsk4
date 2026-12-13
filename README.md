@@ -15,7 +15,7 @@ Elle s'installe sur le téléphone comme une application, avec son icône, et fo
 
 ### 2. Déposer les fichiers
 1. Dans le dépôt, cliquez sur le lien **uploading an existing file**, ou bien sur **Add file**, puis **Upload files**.
-2. Glissez-y **tout le contenu** du dossier `hsk4` : `index.html`, `app.js`, `app.css`, `data.js`, `strokes.js`, `sw.js`, `manifest.webmanifest`, `.nojekyll`, `README.md` et le dossier `icons`. Il y a moins de 100 fichiers et chacun fait moins de 25 Mo : c'est compatible avec l'envoi par le navigateur.
+2. Glissez-y **tous les fichiers** de ce dossier (16 fichiers, aucun sous-dossier) : `index.html`, `app.js`, `app.css`, `data.js`, `strokes.js`, `sw.js`, `manifest.webmanifest`, `README.md`, et les 8 images `.png` (le logo). Vérifiez après l'envoi que les fichiers `.png` apparaissent bien dans la liste du dépôt.
 3. Cliquez sur **Commit changes**.
 
 > Le fichier `.nojekyll` peut être masqué par votre ordinateur, car son nom commence par un point. Il n'est pas indispensable.
